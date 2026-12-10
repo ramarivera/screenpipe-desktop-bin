@@ -8,7 +8,7 @@
 
 pkgname=screenpipe-desktop-bin
 _pkgname=screenpipe
-pkgver=2.7.153
+pkgver=2.7.210
 pkgrel=1
 pkgdesc="Screenpipe desktop app: local 24/7 screen and audio memory for AI agents (official binary)"
 arch=('x86_64')
@@ -46,7 +46,7 @@ source=(
   "LICENSE-${pkgver}.md::https://raw.githubusercontent.com/screenpipe/screenpipe/app-v${pkgver}/LICENSE.md"
 )
 noextract=("${_pkgname}-${pkgver}.deb")
-sha256sums=('5b27590b8e8401cd0f4afc8a749b786b23386bdf3a170782998e073861aa3943'
+sha256sums=('3fc29569da1511c29b18a27c15d0a32d0233311b1edd3e376a5eaeb850470d5c'
             '17e39cd5eb995ea4b41afc66d1e8b5ee7f4c7a67383dc24b2ddecca33230d5c7')
 
 prepare() {
