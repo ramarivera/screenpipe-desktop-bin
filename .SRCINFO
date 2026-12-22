@@ -1,6 +1,6 @@
 pkgbase = screenpipe-desktop-bin
 	pkgdesc = Screenpipe desktop app: local 24/7 screen and audio memory for AI agents (official binary)
-	pkgver = 2.7.221
+	pkgver = 2.7.226
 	pkgrel = 1
 	url = https://screenpi.pe
 	arch = x86_64
@@ -29,12 +29,12 @@ pkgbase = screenpipe-desktop-bin
 	depends = xz
 	provides = screenpipe-desktop
 	conflicts = screenpipe-desktop
-	noextract = screenpipe-2.7.221.deb
+	noextract = screenpipe-2.7.226.deb
 	options = !strip
 	options = !debug
-	source = screenpipe-2.7.221.deb::https://screenpi.pe/api/app-update/download/stable/2.7.221/x86_64-unknown-linux-gnu/screenpipe_2.7.221_amd64.deb
-	source = LICENSE-2.7.221.md::https://raw.githubusercontent.com/screenpipe/screenpipe/app-v2.7.221/LICENSE.md
-	sha256sums = 3bcf55cbd9691caea7ae63bf1fe94f39f583bea2e4588ffc5f7d3ea02d761660
+	source = screenpipe-2.7.226.deb::https://screenpi.pe/api/app-update/download/stable/2.7.226/x86_64-unknown-linux-gnu/screenpipe_2.7.226_amd64.deb
+	source = LICENSE-2.7.226.md::https://raw.githubusercontent.com/screenpipe/screenpipe/app-v2.7.226/LICENSE.md
+	sha256sums = 3ffe6fc47f04dd0687d47f1c85187ce62baa1129d0af4468e054a8fc2f565abf
 	sha256sums = 17e39cd5eb995ea4b41afc66d1e8b5ee7f4c7a67383dc24b2ddecca33230d5c7
 
 pkgname = screenpipe-desktop-bin
